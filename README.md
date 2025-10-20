@@ -1,5 +1,11 @@
-# java-calculator
-문자열 계산기 미션 저장소
+# java-calculator-precourse
 
-## 우아한테크코스 코드리뷰
-* [온라인 코드 리뷰 과정](https://github.com/woowacourse/woowacourse-docs/blob/master/maincourse/README.md)
+## 기능 목록
+- [ ] 빈 문자열 입력 시 0을 반환한다. (예: "")
+- [ ] 숫자 하나면 그 값을 반환한다. (예: "7" → 7)
+- [ ] 쉼표(,)와 콜론(:)을 기본 구분자로 사용한다. (예: "1,2:3" → 6)
+- [ ] 커스텀 구분자를 지원한다. (형식: `//<구분자>\n<숫자들>`, 예: "//;\n1;2;3" → 6)
+- [ ] 구분자로 분리한 모든 양의 정수를 합한다.
+- [ ] 숫자가 아닌 값이 포함되면 예외(IllegalArgumentException)를 발생시킨다.
+- [ ] 음수가 포함되면 예외(IllegalArgumentException)를 발생시킨다. (메시지에 문제 값을 포함)
+- [ ] 출력 형식을 지킨다. (정확히 `결과 : X`)
